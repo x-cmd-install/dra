@@ -1,3 +1,45 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: dra
+  binname: dra
+  visiblename: dra
+  version: 0.10.3
+  origversion: 0.10.3-1
+  status: newest
+  summary: A command line tool to download assets from GitHub releases
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: dra
+  binname: dra
+  visiblename: dra
+  version: 0.10.3
+  origversion: 0.10.3-1
+  status: newest
+  summary: A command line tool to download assets from GitHub releases
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: dra
+  binname: dra
+  visiblename: dra
+  version: 0.10.3
+  origversion: 0.10.3-1
+  status: newest
+  summary: A command line tool to download assets from GitHub releases
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: extras
+  binname: dra
+  visiblename: dra
+  version: 0.10.3
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: dra
@@ -54,56 +96,3 @@
   origversion: null
   status: rolling
   summary: Command-line tool to download release assets from GitHub
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: dra
-  binname: dra
-  visiblename: dra
-  version: 0.10.3
-  origversion: 0.10.3-1
-  status: newest
-  summary: A command line tool to download assets from GitHub releases
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: dra
-  binname: dra
-  visiblename: dra
-  version: 0.10.3
-  origversion: 0.10.3-1
-  status: newest
-  summary: A command line tool to download assets from GitHub releases
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: dra
-  binname: dra
-  visiblename: dra
-  version: 0.10.3
-  origversion: 0.10.3-1
-  status: newest
-  summary: A command line tool to download assets from GitHub releases
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: dra
-  binname: dra
-  visiblename: dra
-  version: 0.10.3
-  origversion: 0.10.3-1
-  status: newest
-  summary: A command line tool to download assets from GitHub releases
-  licenses:
-    - MIT
-- repo: scoop
-  subrepo: extras
-  binname: dra
-  visiblename: dra
-  version: 0.10.3
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
